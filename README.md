@@ -4,6 +4,11 @@ UT Course
 
 This repository covers what I learned about **optimization** through coursework, neural network experiments, and practical problems in **Python and MATLAB**.
 
+
+*Each folder has its own README with more details about the exercises and experiments.*
+
+---
+
 ## [Distributed Optimization and Learning](./Distributed-and-Optimization-and-Learning-Course/)
 
 I learned how to check **convexity**, derive a dual problem, and use the **KKT conditions** to study constrained problems. In Python, I tested how step size affects the projected subgradient method and compared **steepest descent** with **Newton’s method**.
@@ -16,4 +21,3 @@ I plotted the paths of **gradient descent** and **natural gradient descent** to 
 
 I learned how to turn practical decisions into **objectives and constraints**. I used **CVXPY in Python** for production planning and vehicle routing. In **MATLAB**, I used **CasADi** to build a model predictive controller that guides a robot toward a target position and orientation.
 
-*Each folder has its own README with more details about the exercises and experiments.*
