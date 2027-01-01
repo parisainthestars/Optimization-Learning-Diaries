@@ -11,7 +11,7 @@ This repository covers what I learned about **optimization** through coursework,
 
 ## [Distributed Optimization and Learning](./Distributed-and-Optimization-and-Learning-Course/)
 
-I learned how to check **convexity**, derive a dual problem, and use the **KKT conditions** to study constrained problems. In Python, I tested how step size affects the projected subgradient method and compared **steepest descent** with **Newton’s method**.
+I studied **convexity**, **Lagrangian duality**, and **KKT conditions** for constrained optimization problems. In Python, I compared different step-size strategies for the projected subgradient method and examined the convergence of **steepest descent** and **Newton’s method**. For my theoretical research assignment, I explored how **differential privacy** and communication constraints influence information-theoretic generalization bounds in **federated learning**.
 
 ## [Optimizer Odyssey](./Optimizer-Odyssey/)
 
