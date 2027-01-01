@@ -21,3 +21,6 @@ I plotted the paths of **gradient descent** and **natural gradient descent** to 
 
 I learned how to turn practical decisions into **objectives and constraints**. I used **CVXPY in Python** for production planning and vehicle routing. In **MATLAB**, I used **CasADi** to build a model predictive controller that guides a robot toward a target position and orientation.
 
+## [Riemannian Optimization](./Riemannian-Optimization/)
+
+I audited EPFL’s **Riemannian Optimization (MATH-512)** course and worked through the weekly exercises by hand. I learned how to formulate constrained problems on **smooth manifolds** and studied how their geometry affects optimization algorithms, including **Riemannian gradient descent**, **Newton’s method**, and **trust-region methods**.
