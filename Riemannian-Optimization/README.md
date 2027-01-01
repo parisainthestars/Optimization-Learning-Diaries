@@ -38,7 +38,7 @@ I learned how the choice of metric determines the **Riemannian gradient**. For a
 I used a first-order Taylor expansion to derive the stationarity condition. I then studied **Riemannian gradient descent** and how backtracking line search chooses a step size that gives sufficient decrease.
 
 $$
-x_{k+1}=R_{x_k}\!\left(-\alpha_k\,\operatorname{grad} f(x_k)\right)
+x_{k+1} = R_{x_k}\left(-\alpha_k\,\mathrm{grad}\,f(x_k)\right)
 $$
 
 Here $\alpha_k$ is the step size, and $R_{x_k}$ maps the step back onto the manifold.
