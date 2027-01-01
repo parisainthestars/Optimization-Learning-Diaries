@@ -1,29 +1,23 @@
-# Optimization and Distributed Systems (DOL) - Homework 1
+# Optimization Learning Diaries
 
-This repository contains the report and Python implementations for the first homework of the **Optimization and Distributed Systems** course.
+UT Course
 
-## 📚 Assignment Overview
+This repository covers what I learned about **optimization** through coursework, neural network experiments, and practical problems in **Python and MATLAB**.
 
-### Part 1: Theoretical Foundations (Q1–Q6)
-Mathematical derivations and proofs covering:
-* **Curvature Analysis:** Determining convexity/concavity of various functions.
-* **Duality Theory:** Deriving the dual problem for $l_1$-norm projection and analyzing Slater's condition.
-* **KKT Conditions:** Solving for global minima in non-convex quadratic problems using KKT stationarity and feasibility.
-* **Line Search:** Analytical derivation of exact step sizes for descent directions.
 
-### Part 2: Simulations & Algorithms (Q7–Q8)
-Python implementations comparing optimization algorithms:
-
-* **Projected Subgradient Method:**
-    * Minimized a piece-wise linear function.
-    * Analyzed convergence behavior under four different step-size rules (Constant vs. Diminishing).
-
-* **Newton's Method vs. Steepest Descent:**
-    * Implemented **Steepest Descent**, **Newton's Method**, and a **Combined Method** with backtracking line search.
-    * Tested on three distinct functions (Strongly Convex, Non-Convex/Unstable, and Rosenbrock) to demonstrate convergence rates and stability.
+*Each folder has its own README with more details about the exercises and experiments.*
 
 ---
 
-### 🛠 Tools
-* **Language:** Python
-* **Libraries:** `cvxpy` (for ground truth verification), `numpy`, `matplotlib`.
+## [Distributed Optimization and Learning](./Distributed-and-Optimization-and-Learning-Course/)
+
+I learned how to check **convexity**, derive a dual problem, and use the **KKT conditions** to study constrained problems. In Python, I tested how step size affects the projected subgradient method and compared **steepest descent** with **Newton’s method**.
+
+## [Optimizer Odyssey](./Optimizer-Odyssey/)
+
+I plotted the paths of **gradient descent** and **natural gradient descent** to see how the shape of the loss surface affects each step. I also tracked the **Neural Tangent Kernel** to study feature learning and used **PCA** to visualize how a neural network’s weights changed during training.
+
+## [Various Optimization Algorithms](./Various-Optimization-Algorithms/)
+
+I learned how to turn practical decisions into **objectives and constraints**. I used **CVXPY in Python** for production planning and vehicle routing. In **MATLAB**, I used **CasADi** to build a model predictive controller that guides a robot toward a target position and orientation.
+
