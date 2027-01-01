@@ -1,29 +1,49 @@
-# Optimization and Distributed Systems (DOL) - Homework 1
+# Distributed Optimization and Learning (DOL)
 
-This repository contains the report and Python implementations for the first homework of the **Optimization and Distributed Systems** course.
 
-## 📚 Assignment Overview
-
-### Part 1: Theoretical Foundations (Q1–Q6)
-Mathematical derivations and proofs covering:
-* **Curvature Analysis:** Determining convexity/concavity of various functions.
-* **Duality Theory:** Deriving the dual problem for $l_1$-norm projection and analyzing Slater's condition.
-* **KKT Conditions:** Solving for global minima in non-convex quadratic problems using KKT stationarity and feasibility.
-* **Line Search:** Analytical derivation of exact step sizes for descent directions.
-
-### Part 2: Simulations & Algorithms (Q7–Q8)
-Python implementations comparing optimization algorithms:
-
-* **Projected Subgradient Method:**
-    * Minimized a piece-wise linear function.
-    * Analyzed convergence behavior under four different step-size rules (Constant vs. Diminishing).
-
-* **Newton's Method vs. Steepest Descent:**
-    * Implemented **Steepest Descent**, **Newton's Method**, and a **Combined Method** with backtracking line search.
-    * Tested on three distinct functions (Strongly Convex, Non-Convex/Unstable, and Rosenbrock) to demonstrate convergence rates and stability.
+This repository contains my coursework in **distributed optimization and learning**, covering convex analysis, numerical optimization, federated learning, and information-theoretic generalization bounds.
 
 ---
 
-### 🛠 Tools
-* **Language:** Python
-* **Libraries:** `cvxpy` (for ground truth verification), `numpy`, `matplotlib`.
+## [Homework 1 ](./HW%231/)
+
+- **Convex Analysis and Numerical Optimization**
+
+### Theoretical Analysis (Q1–Q6)
+
+- **Convexity and Concavity** — Examined the curvature of different functions using first- and second-order optimality criteria.
+- **Lagrangian Duality** — Derived the dual formulation of an $\ell_1$-norm projection problem and investigated Slater’s condition and strong duality.
+- **Karush–Kuhn–Tucker Conditions** — Characterized candidate solutions to constrained non-convex quadratic problems and examined their global optimality.
+- **Exact Line Search** — Derived analytical expressions for optimal step sizes along given descent directions.
+
+### Numerical Experiments (Q7–Q8)
+
+**Projected Subgradient Method**
+
+I implemented the projected subgradient method to minimize a piecewise-linear objective over a constrained feasible set. I compared four constant and diminishing step-size strategies and examined their effects on convergence and the optimality gap.
+
+**Steepest Descent and Newton’s Method**
+
+I implemented steepest descent, Newton’s method, and a hybrid method with backtracking line search. I compared their convergence rates and numerical stability across strongly convex and non-convex objectives, including the Rosenbrock function.
+
+**Tools** — Python, NumPy, Matplotlib, and CVXPY for numerical verification.
+
+---
+
+## [Homework 2](./HW%232/)
+
+- **Privacy-Preserving Federated Learning and Information-Theoretic Generalization Bounds**
+
+
+**Theoretical Research Assignment** · [Presentation](./HW%232/Federated_privacy_presentation.pdf)
+
+I reviewed research on **differentially private federated learning** and its connection to information-theoretic generalization bounds. My theoretical analysis covered:
+
+- **Differential Privacy** — Gaussian mechanisms, privacy amplification through subsampling, and divergence contraction across training rounds.
+- **Generalization Bounds** — Mutual information, algorithmic stability, and bounds on the expected generalization gap.
+- **Communication Constraints** — The effects of limited communication budgets, model compression, and local privacy guarantees on distributed learning.
+### Main References
+
+- Shahab Asoodeh and Flavio P. Calmon, *Differentially Private Federated Learning: An Information-Theoretic Perspective*.
+- Leighton P. Barnes, Alex Dytso, and H. Vincent Poor, *Improved Information Theoretic Generalization Bounds for Distributed and Federated Learning*.
+- Qinbin Li et al., *A Survey on Federated Learning Systems: Vision, Hype and Reality for Data Privacy and Protection*.
